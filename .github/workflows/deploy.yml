@@ -11,7 +11,7 @@ env:
   REMOTE_BASE_DIR: /home/ubuntu/kakao
   APP_NAME: rexa_v1.1
   REMOTE_DB_HOST: rexa.cb2ek4cak9id.ap-northeast-2.rds.amazonaws.com
-  REMOTE_BOS_SERVER_BASE_URL: http://localhost:10000/api
+  REMOTE_BOS_SERVER_BASE_URL: http://127.0.0.1:3001/api/bos
   REMOTE_REDIS_URL: rediss://rexa-cache-u4blac.serverless.apn2.cache.amazonaws.com:6379
 
 jobs:
@@ -52,7 +52,7 @@ jobs:
           KAKAO_BOT_REST_API_KEY=${{ secrets.KAKAO_REST_API_KEY }}          
           BROADCAST_ENABLED=true
 
-          BOS_SERVER_BASE_URL=http://52.78.92.214/api
+          BOS_SERVER_BASE_URL=http://127.0.0.1:3001/api/bos
           COMMERCIAL_AREA_TOP_K=3
           COMMERCIAL_AREA_TIMEOUT_SECONDS=20
 
